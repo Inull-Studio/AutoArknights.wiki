@@ -8,4 +8,4 @@ PyQt5
 ```
 ## 关于文档
 
-本文档由[basket_ball](https://github.com/basket-ball)编写和修改，解释权归[basket_ball](https://github.com/basket-ball)所有。
+本文档由[basket_ball](https://github.com/basket-ball)和[moran](https://github.com/GitHub-moran)编写和修改，解释权归[Moran-Studio](https://github.com/Moran-Studio)所有。
