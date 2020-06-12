@@ -1,18 +1,16 @@
-## 入门
+## [入门]()
 - [添加模拟器数据]()
   - [远程扫描]()
 ## [常见问题](https://github.com/Moran-Studio/AutoArknights/wiki/FAQ)
-## 链接
-- [链接]()
+## [链接]()
 - [链接设置]()
   - [设备选择]()
   - [关卡选择]()
   - [高级]()
-## 企鹅统计
+## [企鹅统计](https://penguin-stats.cn)
 - [汇报]()
 - [规划]()
-## 数据
-- [Data]()
-  - [Plan]()
-  - [Report]()
-  - [Mission]()
+## [Data]()
+- [Plan]()
+- [Report]()
+- [Mission]()
