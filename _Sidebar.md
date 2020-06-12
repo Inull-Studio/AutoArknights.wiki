@@ -1,7 +1,7 @@
 ## 入门
 - [添加模拟器数据]()
   - [远程扫描]()
-## [常见问题]()
+## [常见问题](https://github.com/Moran-Studio/AutoArknights/wiki/FAQ)
 ## 链接
 - [链接]()
 - [链接设置]()
