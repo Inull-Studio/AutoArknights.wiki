@@ -8,7 +8,9 @@ requests
 opencv-python
 PyQt5
 ```
-> pip3 install requests opencv-python PyQt5
+```
+pip3 install requests opencv-python PyQt5
+```
 
 ## 安装环境
 
