@@ -16,7 +16,7 @@ pip3 install requests opencv-python PyQt5
 
 ## 安装环境
 
-目前推荐在64位Windows7、Windows10环境下安装，并且最好安装夜神模拟器
+目前推荐在64位Windows10环境下安装，并且最好安装夜神模拟器
 
 ## 关于文档
 
