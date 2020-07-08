@@ -8,7 +8,7 @@ requests
 opencv-python
 PyQt5
 ```
-> 如果选择exe版安装文件的话，则不需要依赖，已经是打包好的文件。
+> 如果选择Windows版安装文件的话，则不需要依赖，已经是打包好的文件。
 
 ```
 pip3 install requests opencv-python PyQt5
