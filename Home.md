@@ -8,7 +8,7 @@ requests
 opencv-python
 PyQt5
 ```
-> 如果选择exe版安装文件的话，则不需要依赖，已经是打包好的文件
+> 如果选择exe版安装文件的话，则不需要依赖，已经是打包好的文件。
 
 ```
 pip3 install requests opencv-python PyQt5
@@ -16,7 +16,7 @@ pip3 install requests opencv-python PyQt5
 
 ## 安装环境
 
-目前推荐在64位Windows10环境下安装，并且最好安装夜神模拟器
+目前推荐在64位Windows10环境下安装，并且最好安装夜神模拟器(可以不安装，不过远程扫描识别模块还在测试阶段)。
 
 ## 关于文档
 
