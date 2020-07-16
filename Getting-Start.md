@@ -6,7 +6,7 @@
 ***
 
 启动自检会检测本地文件和文件夹是否完整，不完整则会自动创建，_**但是Config.ini文件是启动关键文件，丢失则不能运行。**_
-
+![scan scan](https://github.com/Moran-Studio/AutoArknights/blob/master/usage/scan.png)
 ## 添加模拟器数据
 ### 本地扫描
 
