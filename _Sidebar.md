@@ -1,6 +1,7 @@
 ## [首页](https://github.com/Moran-Studio/AutoArknights/wiki)
 ## [入门](https://github.com/Moran-Studio/AutoArknights/wiki/Getting-Start)
 - [添加模拟器数据](https://github.com/Moran-Studio/AutoArknights/wiki/Getting-Start#%E6%B7%BB%E5%8A%A0%E6%A8%A1%E6%8B%9F%E5%99%A8%E6%95%B0%E6%8D%AE)
+  - [本地扫描](https://github.com/Moran-Studio/AutoArknights/wiki/Getting-Start#本地扫描)
   - [远程扫描](https://github.com/Moran-Studio/AutoArknights/wiki/Getting-Start#%E8%BF%9C%E7%A8%8B%E6%89%AB%E6%8F%8F)
 ## [常见问题](https://github.com/Moran-Studio/AutoArknights/wiki/FAQ)
 ## [链接](https://github.com/Moran-Studio/AutoArknights/wiki/Link)
