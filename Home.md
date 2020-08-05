@@ -20,7 +20,7 @@ PyQt5
 pywin32
 packaging
 ```
-> 如果选择Windows版安装文件的话，则不需要依赖，已经是打包好的文件。
+> 如果选择Windows版可执行文件，和打包文件的话，则不需要依赖，已经是打包好的文件。
 
 ```
 pip3 install requests opencv-python PyQt5 pywin32 packaging
