@@ -28,7 +28,7 @@ pip3 install requests opencv-python PyQt5 pywin32 packaging
 
 ## 安装环境
 
-目前推荐在64位Windows10环境下安装，并且最好安装夜神模拟器(可以不安装，不过远程扫描识别模块还在测试阶段)。
+目前推荐在64位Windows10环境下安装，并且最好安装夜神模拟器(可以不安装，不过远程扫描模块还在测试阶段)。
 
 ## 关于文档
 
